@@ -1,0 +1,16 @@
+{
+  "name": "ngiudi-split-pdf",
+  "version": "1.0.0",
+  "description": "Un script para dividir un archivo PDF en páginas individuales.",
+  "author": "Nicolás Giudice",
+  "license": "ISC",
+  "main": "app.js",
+  "type": "module",
+  "keywords": ["pdf", "split", "node"],
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
